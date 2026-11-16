@@ -1,0 +1,5 @@
+f(x:int) returns r:int uses a, dead {
+    a = 2 + 3;
+    dead = x * 8;
+    r = (x + 0) * 1 + a;
+}

@@ -1,0 +1,29 @@
+function score(s2) {
+B0:
+    s4 = copy 0
+    s3 = copy 0
+    jump B1
+B1:
+    t0 = lt s4, s2
+    branch t0, B2, B3
+B2:
+    t1 = lt s4, 3
+    branch t1, B4, B6
+B4:
+    t2 = add s4, 1
+    t3 = add s4, 2
+    t4 = mul t2, t3
+    t5 = add s3, t4
+    s3 = copy t5
+    jump B5
+B6:
+    t6 = sub s3, 1
+    s3 = copy t6
+    jump B5
+B5:
+    t7 = add s4, 1
+    s4 = copy t7
+    jump B1
+B3:
+    return s3
+}
