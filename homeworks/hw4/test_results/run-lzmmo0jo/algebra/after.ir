@@ -1,0 +1,20 @@
+function f(s2) {
+B0:
+    t0 = copy s2
+    s3 = copy t0
+    t1 = copy s2
+    s4 = copy t1
+    t2 = copy s2
+    s5 = copy t2
+    t3 = copy s2
+    s6 = copy t3
+    t4 = copy s2
+    s7 = copy t4
+    t5 = copy 0
+    s8 = copy t5
+    t6 = copy 0
+    s9 = copy t6
+    t7 = copy s2
+    s10 = copy t7
+    return s3, s4, s5, s6, s7, s8, s9, s10
+}

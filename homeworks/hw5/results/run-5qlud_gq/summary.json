@@ -1,0 +1,137 @@
+[
+  {
+    "variant": "original",
+    "property": "no_error",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "original/no_error/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "original",
+    "property": "ack_origin",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "original/ack_origin/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "original",
+    "property": "idle_origin",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "original/idle_origin/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "original",
+    "property": "response",
+    "holds": false,
+    "expected": false,
+    "errors": 1,
+    "log": "original/response/verify.log",
+    "trace": "original/response/trace.log"
+  },
+  {
+    "variant": "original",
+    "property": "recurrent_ack",
+    "holds": false,
+    "expected": false,
+    "errors": 1,
+    "log": "original/recurrent_ack/verify.log",
+    "trace": "original/recurrent_ack/trace.log"
+  },
+  {
+    "variant": "repaired",
+    "property": "no_error",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "repaired/no_error/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "repaired",
+    "property": "ack_origin",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "repaired/ack_origin/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "repaired",
+    "property": "idle_origin",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "repaired/idle_origin/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "repaired",
+    "property": "response",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "repaired/response/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "repaired",
+    "property": "recurrent_ack",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "repaired/recurrent_ack/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "unsafe",
+    "property": "no_error",
+    "holds": false,
+    "expected": false,
+    "errors": 1,
+    "log": "unsafe/no_error/verify.log",
+    "trace": "unsafe/no_error/trace.log"
+  },
+  {
+    "variant": "unsafe",
+    "property": "ack_origin",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "unsafe/ack_origin/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "unsafe",
+    "property": "idle_origin",
+    "holds": true,
+    "expected": true,
+    "errors": 0,
+    "log": "unsafe/idle_origin/verify.log",
+    "trace": null
+  },
+  {
+    "variant": "unsafe",
+    "property": "response",
+    "holds": false,
+    "expected": false,
+    "errors": 1,
+    "log": "unsafe/response/verify.log",
+    "trace": "unsafe/response/trace.log"
+  },
+  {
+    "variant": "unsafe",
+    "property": "recurrent_ack",
+    "holds": false,
+    "expected": false,
+    "errors": 1,
+    "log": "unsafe/recurrent_ack/verify.log",
+    "trace": "unsafe/recurrent_ack/trace.log"
+  }
+]

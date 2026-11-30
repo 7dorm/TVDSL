@@ -1,0 +1,49 @@
+never no_error {    /* !([] ((state!=error))) */
+T0_init:
+	do
+	:: atomic { (! (((state!=error)))) -> assert(!(! (((state!=error))))) }
+	:: (1) -> goto T0_init
+	od;
+accept_all:
+	skip
+}
+never ack_origin {    /* !([] ((! ((state==ack))) || ((previous==req)))) */
+T0_init:
+	do
+	:: atomic { (! (((! ((state==ack))) || ((previous==req))))) -> assert(!(! (((! ((state==ack))) || ((previous==req)))))) }
+	:: (1) -> goto T0_init
+	od;
+accept_all:
+	skip
+}
+never idle_origin {    /* !([] ((! ((state==idle))) || (((previous==idle)) || ((previous==ack))))) */
+T0_init:
+	do
+	:: atomic { (! (((! ((state==idle))) || (((previous==idle)) || ((previous==ack)))))) -> assert(!(! (((! ((state==idle))) || (((previous==idle)) || ((previous==ack))))))) }
+	:: (1) -> goto T0_init
+	od;
+accept_all:
+	skip
+}
+never response {    /* !([] ((! ((state==req))) || (<> ((state==ack))))) */
+T0_init:
+	do
+	:: (! ((! ((state==req)))) && ! (((state==ack)))) -> goto accept_S4
+	:: (1) -> goto T0_init
+	od;
+accept_S4:
+	do
+	:: (! (((state==ack)))) -> goto accept_S4
+	od;
+}
+never recurrent_ack {    /* !([] (<> ((state==ack)))) */
+T0_init:
+	do
+	:: (! (((state==ack)))) -> goto accept_S4
+	:: (1) -> goto T0_init
+	od;
+accept_S4:
+	do
+	:: (! (((state==ack)))) -> goto accept_S4
+	od;
+}

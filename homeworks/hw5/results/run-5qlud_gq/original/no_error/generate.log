@@ -1,0 +1,10 @@
+$ spin -a protocol.pml
+ltl no_error: [] ((state!=error))
+ltl ack_origin: [] ((! ((state==ack))) || ((previous==req)))
+ltl idle_origin: [] ((! ((state==idle))) || (((previous==idle)) || ((previous==ack))))
+ltl response: [] ((! ((state==req))) || (<> ((state==ack))))
+ltl recurrent_ack: [] (<> ((state==ack)))
+  the model contains 5 never claims: recurrent_ack, response, idle_origin, ack_origin, no_error
+  only one claim is used in a verification run
+  choose which one with ./pan -a -N name (defaults to -N no_error)
+  or use e.g.: spin -search -ltl no_error protocol.pml

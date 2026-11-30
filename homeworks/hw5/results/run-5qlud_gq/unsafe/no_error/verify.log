@@ -1,0 +1,31 @@
+$ ./pan -a -b -m10000 -w18 -N no_error
+pan: ltl formula no_error
+pan:1: assertion violated  !( !((state!=1))) (at depth 6)
+pan: wrote protocol.pml.trail
+
+(Spin Version 6.5.2 -- 6 December 2019)
+Warning: Search not completed
+
+Full statespace search for:
+	never claim         	+ (no_error)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 28 byte, depth reached 9, errors: 1
+        6 states, stored
+        2 states, matched
+        8 transitions (= stored+matched)
+        0 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.000	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.284	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    0.534	memory used for DFS stack (-m10000)
+    2.730	total actual memory usage
+
+
+
+pan: elapsed time 0.01 seconds

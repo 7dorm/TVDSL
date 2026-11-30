@@ -1,0 +1,11 @@
+function f() {
+B0:
+    t0 = add 2, 3
+    s3 = copy t0
+    t1 = mul s3, 4
+    t2 = div 8, 2
+    t3 = sub t1, t2
+    t4 = neg t3
+    s2 = copy t4
+    return s2
+}

@@ -1,0 +1,14 @@
+
+        f(n:int,m:int) returns r:int uses i,j {
+            i=0;
+            r=0;
+            while (i < n) {
+                j=0;
+                while (j < m) {
+                    r=(r+1)*1;
+                    j=(j+1)-0;
+                }
+                i=i+1;
+            }
+        }
+        

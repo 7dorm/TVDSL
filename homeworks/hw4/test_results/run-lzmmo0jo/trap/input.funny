@@ -1,0 +1,1 @@
+f(x:int) returns r:int uses dead {dead=(7/x)*0; r=2;}

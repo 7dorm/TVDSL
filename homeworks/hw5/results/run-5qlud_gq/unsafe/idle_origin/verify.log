@@ -1,0 +1,34 @@
+$ ./pan -a -b -m10000 -w18 -N idle_origin
+pan: ltl formula idle_origin
+
+(Spin Version 6.5.2 -- 6 December 2019)
+
+Full statespace search for:
+	never claim         	+ (idle_origin)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 28 byte, depth reached 9, errors: 0
+        7 states, stored
+        5 states, matched
+       12 transitions (= stored+matched)
+        0 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.000	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.284	actual memory usage for states
+    2.000	memory used for hash table (-w18)
+    0.534	memory used for DFS stack (-m10000)
+    2.730	total actual memory usage
+
+
+unreached in proctype Protocol
+	protocol.pml:23, state 28, "-end-"
+	(1 of 28 states)
+unreached in claim idle_origin
+	_spin_nvr.tmp:26, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0.01 seconds

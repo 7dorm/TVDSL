@@ -1,0 +1,20 @@
+function f(s2) {
+B0:
+    t0 = add s2, 0
+    s3 = copy t0
+    t1 = add 0, s2
+    s4 = copy t1
+    t2 = sub s2, 0
+    s5 = copy t2
+    t3 = mul s2, 1
+    s6 = copy t3
+    t4 = mul 1, s2
+    s7 = copy t4
+    t5 = mul s2, 0
+    s8 = copy t5
+    t6 = mul 0, s2
+    s9 = copy t6
+    t7 = div s2, 1
+    s10 = copy t7
+    return s3, s4, s5, s6, s7, s8, s9, s10
+}
