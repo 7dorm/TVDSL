@@ -4,7 +4,10 @@ from bisect import bisect_right
 from dataclasses import dataclass
 from functools import lru_cache
 
-from automata import ASCII, RULES, build
+if __package__:
+    from .automata import ASCII, RULES, build
+else:
+    from automata import ASCII, RULES, build
 
 
 @dataclass(frozen=True)

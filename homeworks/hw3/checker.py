@@ -5,7 +5,10 @@ from dataclasses import dataclass, field
 import json
 from pathlib import Path
 
-from parser import parse
+if __package__:
+    from .parser import parse
+else:
+    from parser import parse
 
 
 INT = "int"

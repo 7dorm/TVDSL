@@ -1,0 +1,12 @@
+score(n:int) returns r:int uses i {
+    i = 0;
+    r = 0;
+    while (i < n) {
+        if (i < 3) {
+            r = r + (i + 1) * (i + 2);
+        } else {
+            r = r - 1;
+        }
+        i = i + 1;
+    }
+}

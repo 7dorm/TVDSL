@@ -1,0 +1,269 @@
+{
+  "diagnostics": [],
+  "before": {
+    "functions": {
+      "f": {
+        "entry": "B0",
+        "params": [
+          "s2",
+          "s3"
+        ],
+        "return_types": [
+          "int"
+        ],
+        "values": {
+          "s2": {
+            "kind": "parameter",
+            "name": "x",
+            "type": "int"
+          },
+          "s3": {
+            "kind": "parameter",
+            "name": "y",
+            "type": "int"
+          },
+          "s4": {
+            "kind": "return",
+            "name": "r",
+            "type": "int"
+          },
+          "t0": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t1": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t2": {
+            "kind": "temporary",
+            "type": "int"
+          }
+        },
+        "blocks": [
+          {
+            "label": "B0",
+            "instructions": [
+              {
+                "op": "add",
+                "args": [
+                  "s2",
+                  "s3"
+                ],
+                "results": [
+                  "t0"
+                ]
+              },
+              {
+                "op": "add",
+                "args": [
+                  "s2",
+                  "s3"
+                ],
+                "results": [
+                  "t1"
+                ]
+              },
+              {
+                "op": "mul",
+                "args": [
+                  "t0",
+                  "t1"
+                ],
+                "results": [
+                  "t2"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t2"
+                ],
+                "results": [
+                  "s4"
+                ]
+              },
+              {
+                "op": "return",
+                "args": [
+                  "s4"
+                ],
+                "results": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "formulas": {}
+  },
+  "after": {
+    "functions": {
+      "f": {
+        "entry": "B0",
+        "params": [
+          "s2",
+          "s3"
+        ],
+        "return_types": [
+          "int"
+        ],
+        "values": {
+          "s2": {
+            "kind": "parameter",
+            "name": "x",
+            "type": "int"
+          },
+          "s3": {
+            "kind": "parameter",
+            "name": "y",
+            "type": "int"
+          },
+          "s4": {
+            "kind": "return",
+            "name": "r",
+            "type": "int"
+          },
+          "t0": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t1": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t2": {
+            "kind": "temporary",
+            "type": "int"
+          }
+        },
+        "blocks": [
+          {
+            "label": "B0",
+            "instructions": [
+              {
+                "op": "add",
+                "args": [
+                  "s2",
+                  "s3"
+                ],
+                "results": [
+                  "t0"
+                ]
+              },
+              {
+                "op": "add",
+                "args": [
+                  "s2",
+                  "s3"
+                ],
+                "results": [
+                  "t1"
+                ]
+              },
+              {
+                "op": "mul",
+                "args": [
+                  "t0",
+                  "t1"
+                ],
+                "results": [
+                  "t2"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t2"
+                ],
+                "results": [
+                  "s4"
+                ]
+              },
+              {
+                "op": "return",
+                "args": [
+                  "s4"
+                ],
+                "results": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "formulas": {}
+  },
+  "analysis": {
+    "before": {
+      "f": {
+        "cfg": {
+          "B0": []
+        },
+        "liveness": {
+          "B0": {
+            "in": [
+              "s2",
+              "s3"
+            ],
+            "out": []
+          }
+        },
+        "interference": {
+          "t0": [
+            "t1"
+          ],
+          "t1": [
+            "t0"
+          ],
+          "t2": []
+        },
+        "colors": {
+          "t0": 0,
+          "t1": 1,
+          "t2": 0
+        },
+        "metrics": {
+          "instructions": 5,
+          "temporaries": 3,
+          "colors": 2
+        }
+      }
+    },
+    "after": {
+      "f": {
+        "cfg": {
+          "B0": []
+        },
+        "liveness": {
+          "B0": {
+            "in": [
+              "s2",
+              "s3"
+            ],
+            "out": []
+          }
+        },
+        "interference": {
+          "t0": [
+            "t1"
+          ],
+          "t1": [
+            "t0"
+          ],
+          "t2": []
+        },
+        "colors": {
+          "t0": 0,
+          "t1": 1,
+          "t2": 0
+        },
+        "metrics": {
+          "instructions": 5,
+          "temporaries": 3,
+          "colors": 2
+        }
+      }
+    }
+  }
+}

@@ -4,7 +4,10 @@ import argparse
 import json
 from pathlib import Path
 
-from lexer import LexError, tokenize
+if __package__:
+    from .lexer import LexError, tokenize
+else:
+    from lexer import LexError, tokenize
 
 COMPARISONS = {"EQ", "NE", "LT", "LE", "GT", "GE"}
 EXPR_START = {"IDENT", "LENGTH", "INT", "TRUE", "FALSE", "LPAREN", "MINUS", "NOT", "FORALL", "EXISTS"}
