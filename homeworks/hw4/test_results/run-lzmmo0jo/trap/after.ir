@@ -1,0 +1,5 @@
+function f(s2) {
+B0:
+    t0 = div 7, s2
+    return 2
+}

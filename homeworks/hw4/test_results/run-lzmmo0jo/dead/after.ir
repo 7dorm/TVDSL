@@ -1,0 +1,5 @@
+function f(s2) {
+B0:
+    s3 = copy s2
+    return s3
+}

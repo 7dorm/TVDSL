@@ -1,0 +1,13 @@
+{
+  "diagnostics": [
+    {
+      "phase": "semantic",
+      "code": "unknown_name",
+      "message": "Переменная 'unknown' не объявлена в этой области",
+      "node_type": "Name",
+      "offset": 21,
+      "line": 1,
+      "column": 22
+    }
+  ]
+}

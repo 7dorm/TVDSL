@@ -1,0 +1,30 @@
+$ spin -DUNSAFE -t -p -g -k protocol.pml.trail protocol.pml
+ltl no_error: [] ((state!=error))
+ltl ack_origin: [] ((! ((state==ack))) || ((previous==req)))
+ltl idle_origin: [] ((! ((state==idle))) || (((previous==idle)) || ((previous==ack))))
+ltl response: [] ((! ((state==req))) || (<> ((state==ack))))
+ltl recurrent_ack: [] (<> ((state==ack)))
+starting claim 4
+Never claim moves to line 31	[(1)]
+  2:	proc  0 (Protocol:1) protocol.pml:12 (state 4)	[((state==idle))]
+  2:	proc  0 (Protocol:1) protocol.pml:12 (state 2)	[previous = state]
+  2:	proc  0 (Protocol:1) protocol.pml:12 (state 3)	[state = req]
+		state = req
+Never claim moves to line 30	[((!(!((state==req)))&&!((state==ack))))]
+  4:	proc  0 (Protocol:1) protocol.pml:14 (state 8)	[((state==req))]
+  4:	proc  0 (Protocol:1) protocol.pml:14 (state 6)	[previous = state]
+		previous = req
+  4:	proc  0 (Protocol:1) protocol.pml:14 (state 7)	[state = req]
+		previous = req
+  <<<<<START OF CYCLE>>>>>
+Never claim moves to line 35	[(!((state==ack)))]
+  6:	proc  0 (Protocol:1) protocol.pml:14 (state 8)	[((state==req))]
+  6:	proc  0 (Protocol:1) protocol.pml:14 (state 6)	[previous = state]
+  6:	proc  0 (Protocol:1) protocol.pml:14 (state 7)	[state = req]
+spin: trail ends after 6 steps
+#processes: 1
+		state = req
+		previous = req
+  6:	proc  0 (Protocol:1) protocol.pml:11 (state 25)
+  6:	proc  - (response:1) _spin_nvr.tmp:34 (state 10)
+1 processes created

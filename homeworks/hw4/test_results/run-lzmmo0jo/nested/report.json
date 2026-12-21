@@ -1,0 +1,877 @@
+{
+  "diagnostics": [],
+  "before": {
+    "functions": {
+      "f": {
+        "entry": "B0",
+        "params": [
+          "s2",
+          "s3"
+        ],
+        "return_types": [
+          "int"
+        ],
+        "values": {
+          "s2": {
+            "kind": "parameter",
+            "name": "n",
+            "type": "int"
+          },
+          "s3": {
+            "kind": "parameter",
+            "name": "m",
+            "type": "int"
+          },
+          "s4": {
+            "kind": "return",
+            "name": "r",
+            "type": "int"
+          },
+          "s5": {
+            "kind": "local",
+            "name": "i",
+            "type": "int"
+          },
+          "s6": {
+            "kind": "local",
+            "name": "j",
+            "type": "int"
+          },
+          "t0": {
+            "kind": "temporary",
+            "type": "bool"
+          },
+          "t1": {
+            "kind": "temporary",
+            "type": "bool"
+          },
+          "t2": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t3": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t4": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t5": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t6": {
+            "kind": "temporary",
+            "type": "int"
+          }
+        },
+        "blocks": [
+          {
+            "label": "B0",
+            "instructions": [
+              {
+                "op": "copy",
+                "args": [
+                  0
+                ],
+                "results": [
+                  "s5"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  0
+                ],
+                "results": [
+                  "s4"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B1"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B1",
+            "instructions": [
+              {
+                "op": "lt",
+                "args": [
+                  "s5",
+                  "s2"
+                ],
+                "results": [
+                  "t0"
+                ]
+              },
+              {
+                "op": "branch",
+                "args": [
+                  "t0"
+                ],
+                "results": [],
+                "targets": [
+                  "B2",
+                  "B3"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B2",
+            "instructions": [
+              {
+                "op": "copy",
+                "args": [
+                  0
+                ],
+                "results": [
+                  "s6"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B4"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B4",
+            "instructions": [
+              {
+                "op": "lt",
+                "args": [
+                  "s6",
+                  "s3"
+                ],
+                "results": [
+                  "t1"
+                ]
+              },
+              {
+                "op": "branch",
+                "args": [
+                  "t1"
+                ],
+                "results": [],
+                "targets": [
+                  "B5",
+                  "B6"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B5",
+            "instructions": [
+              {
+                "op": "add",
+                "args": [
+                  "s4",
+                  1
+                ],
+                "results": [
+                  "t2"
+                ]
+              },
+              {
+                "op": "mul",
+                "args": [
+                  "t2",
+                  1
+                ],
+                "results": [
+                  "t3"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t3"
+                ],
+                "results": [
+                  "s4"
+                ]
+              },
+              {
+                "op": "add",
+                "args": [
+                  "s6",
+                  1
+                ],
+                "results": [
+                  "t4"
+                ]
+              },
+              {
+                "op": "sub",
+                "args": [
+                  "t4",
+                  0
+                ],
+                "results": [
+                  "t5"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t5"
+                ],
+                "results": [
+                  "s6"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B4"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B6",
+            "instructions": [
+              {
+                "op": "add",
+                "args": [
+                  "s5",
+                  1
+                ],
+                "results": [
+                  "t6"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t6"
+                ],
+                "results": [
+                  "s5"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B1"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B3",
+            "instructions": [
+              {
+                "op": "return",
+                "args": [
+                  "s4"
+                ],
+                "results": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "formulas": {}
+  },
+  "after": {
+    "functions": {
+      "f": {
+        "entry": "B0",
+        "params": [
+          "s2",
+          "s3"
+        ],
+        "return_types": [
+          "int"
+        ],
+        "values": {
+          "s2": {
+            "kind": "parameter",
+            "name": "n",
+            "type": "int"
+          },
+          "s3": {
+            "kind": "parameter",
+            "name": "m",
+            "type": "int"
+          },
+          "s4": {
+            "kind": "return",
+            "name": "r",
+            "type": "int"
+          },
+          "s5": {
+            "kind": "local",
+            "name": "i",
+            "type": "int"
+          },
+          "s6": {
+            "kind": "local",
+            "name": "j",
+            "type": "int"
+          },
+          "t0": {
+            "kind": "temporary",
+            "type": "bool"
+          },
+          "t1": {
+            "kind": "temporary",
+            "type": "bool"
+          },
+          "t2": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t3": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t4": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t5": {
+            "kind": "temporary",
+            "type": "int"
+          },
+          "t6": {
+            "kind": "temporary",
+            "type": "int"
+          }
+        },
+        "blocks": [
+          {
+            "label": "B0",
+            "instructions": [
+              {
+                "op": "copy",
+                "args": [
+                  0
+                ],
+                "results": [
+                  "s5"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  0
+                ],
+                "results": [
+                  "s4"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B1"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B1",
+            "instructions": [
+              {
+                "op": "lt",
+                "args": [
+                  "s5",
+                  "s2"
+                ],
+                "results": [
+                  "t0"
+                ]
+              },
+              {
+                "op": "branch",
+                "args": [
+                  "t0"
+                ],
+                "results": [],
+                "targets": [
+                  "B2",
+                  "B3"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B2",
+            "instructions": [
+              {
+                "op": "copy",
+                "args": [
+                  0
+                ],
+                "results": [
+                  "s6"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B4"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B4",
+            "instructions": [
+              {
+                "op": "lt",
+                "args": [
+                  "s6",
+                  "s3"
+                ],
+                "results": [
+                  "t1"
+                ]
+              },
+              {
+                "op": "branch",
+                "args": [
+                  "t1"
+                ],
+                "results": [],
+                "targets": [
+                  "B5",
+                  "B6"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B5",
+            "instructions": [
+              {
+                "op": "add",
+                "args": [
+                  "s4",
+                  1
+                ],
+                "results": [
+                  "t2"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t2"
+                ],
+                "results": [
+                  "t3"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t3"
+                ],
+                "results": [
+                  "s4"
+                ]
+              },
+              {
+                "op": "add",
+                "args": [
+                  "s6",
+                  1
+                ],
+                "results": [
+                  "t4"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t4"
+                ],
+                "results": [
+                  "t5"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t5"
+                ],
+                "results": [
+                  "s6"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B4"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B6",
+            "instructions": [
+              {
+                "op": "add",
+                "args": [
+                  "s5",
+                  1
+                ],
+                "results": [
+                  "t6"
+                ]
+              },
+              {
+                "op": "copy",
+                "args": [
+                  "t6"
+                ],
+                "results": [
+                  "s5"
+                ]
+              },
+              {
+                "op": "jump",
+                "args": [],
+                "results": [],
+                "targets": [
+                  "B1"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "B3",
+            "instructions": [
+              {
+                "op": "return",
+                "args": [
+                  "s4"
+                ],
+                "results": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "formulas": {}
+  },
+  "analysis": {
+    "before": {
+      "f": {
+        "cfg": {
+          "B0": [
+            "B1"
+          ],
+          "B1": [
+            "B2",
+            "B3"
+          ],
+          "B2": [
+            "B4"
+          ],
+          "B4": [
+            "B5",
+            "B6"
+          ],
+          "B5": [
+            "B4"
+          ],
+          "B6": [
+            "B1"
+          ],
+          "B3": []
+        },
+        "liveness": {
+          "B0": {
+            "in": [
+              "s2",
+              "s3"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          },
+          "B1": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          },
+          "B2": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          },
+          "B4": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          },
+          "B5": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          },
+          "B6": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          },
+          "B3": {
+            "in": [
+              "s4"
+            ],
+            "out": []
+          }
+        },
+        "interference": {
+          "t0": [],
+          "t1": [],
+          "t2": [],
+          "t3": [],
+          "t4": [],
+          "t5": [],
+          "t6": []
+        },
+        "colors": {
+          "t0": 0,
+          "t1": 0,
+          "t2": 0,
+          "t3": 0,
+          "t4": 0,
+          "t5": 0,
+          "t6": 0
+        },
+        "metrics": {
+          "instructions": 20,
+          "temporaries": 7,
+          "colors": 1
+        }
+      }
+    },
+    "after": {
+      "f": {
+        "cfg": {
+          "B0": [
+            "B1"
+          ],
+          "B1": [
+            "B2",
+            "B3"
+          ],
+          "B2": [
+            "B4"
+          ],
+          "B4": [
+            "B5",
+            "B6"
+          ],
+          "B5": [
+            "B4"
+          ],
+          "B6": [
+            "B1"
+          ],
+          "B3": []
+        },
+        "liveness": {
+          "B0": {
+            "in": [
+              "s2",
+              "s3"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          },
+          "B1": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          },
+          "B2": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          },
+          "B4": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          },
+          "B5": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5",
+              "s6"
+            ]
+          },
+          "B6": {
+            "in": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ],
+            "out": [
+              "s2",
+              "s3",
+              "s4",
+              "s5"
+            ]
+          },
+          "B3": {
+            "in": [
+              "s4"
+            ],
+            "out": []
+          }
+        },
+        "interference": {
+          "t0": [],
+          "t1": [],
+          "t2": [],
+          "t3": [],
+          "t4": [],
+          "t5": [],
+          "t6": []
+        },
+        "colors": {
+          "t0": 0,
+          "t1": 0,
+          "t2": 0,
+          "t3": 0,
+          "t4": 0,
+          "t5": 0,
+          "t6": 0
+        },
+        "metrics": {
+          "instructions": 20,
+          "temporaries": 7,
+          "colors": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+f(x:int) returns r:int {if (x > 0) r=x+0; else r=0;}

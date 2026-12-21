@@ -1,0 +1,12 @@
+
+        f(n:int) returns r:int uses i,step,dead {
+            i=0;
+            r=0;
+            while (i < n) {
+                step=1+1;
+                r=(r+step)*1;
+                dead=i*8;
+                i=i+1;
+            }
+        }
+        

@@ -1,0 +1,18 @@
+function f(s2) {
+B0:
+    s4 = copy 0
+    s3 = copy 0
+    jump B1
+B1:
+    t0 = lt s4, s2
+    branch t0, B2, B3
+B2:
+    t2 = add s3, 2
+    t3 = copy t2
+    s3 = copy t3
+    t5 = add s4, 1
+    s4 = copy t5
+    jump B1
+B3:
+    return s3
+}

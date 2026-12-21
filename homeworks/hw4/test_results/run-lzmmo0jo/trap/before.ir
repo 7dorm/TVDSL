@@ -1,0 +1,8 @@
+function f(s2) {
+B0:
+    t0 = div 7, s2
+    t1 = mul t0, 0
+    s4 = copy t1
+    s3 = copy 2
+    return s3
+}

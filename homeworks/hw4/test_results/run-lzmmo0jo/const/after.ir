@@ -1,0 +1,11 @@
+function f() {
+B0:
+    t0 = copy 5
+    s3 = copy 5
+    t1 = copy 20
+    t2 = copy 4
+    t3 = copy 16
+    t4 = copy -16
+    s2 = copy -16
+    return -16
+}
