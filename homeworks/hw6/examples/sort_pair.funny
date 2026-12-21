@@ -1,0 +1,9 @@
+sort_pair(a:int, b:int) returns low:int, high:int {
+    if (a <= b) {
+        low = a;
+        high = b;
+    } else {
+        low = b;
+        high = a;
+    }
+}
