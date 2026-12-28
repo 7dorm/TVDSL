@@ -1,0 +1,6 @@
+absolute(x:int) requires x != -2147483648 returns r:int {
+    r = x;
+    if (x < 0) {
+        r = -x;
+    }
+}

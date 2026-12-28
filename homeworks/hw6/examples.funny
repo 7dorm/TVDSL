@@ -1,0 +1,58 @@
+function absval(x:int)
+    requires true
+    returns r:int
+    ensures r >= 0 and ((x >= 0 and r == x) or (x < 0 and r == -x))
+{
+    if (x >= 0) {
+        r = x;
+    } else {
+        r = -x;
+    }
+}
+
+function sumto(n:int)
+    requires n >= 0
+    returns s:int
+    ensures 2 * s == n * (n + 1)
+    uses i:int
+{
+    s = 0;
+    i = 0;
+    while (i < n)
+        invariant i >= 0 and i <= n and 2 * s == i * (i + 1)
+    {
+        s = s + i + 1;
+        i = i + 1;
+    }
+}
+
+function multiply(a:int, n:int)
+    requires n >= 0
+    returns r:int
+    ensures r == a * n
+    uses i:int
+{
+    r = 0;
+    i = 0;
+    while (i < n)
+        invariant i >= 0 and i <= n and r == a * i
+    {
+        r = r + a;
+        i = i + 1;
+    }
+}
+
+function divmodpos(n:int, d:int)
+    requires n >= 0 and d > 0
+    returns q:int, r:int
+    ensures d > 0 and q >= 0 and r >= 0 and r < d and n == d * q + r
+{
+    q = 0;
+    r = n;
+    while (r >= d)
+        invariant d > 0 and q >= 0 and r >= 0 and n == d * q + r
+    {
+        r = r - d;
+        q = q + 1;
+    }
+}
