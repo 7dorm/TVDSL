@@ -1,0 +1,54 @@
+minmax(a:int[]) returns mn:int, mx:int uses i:int {
+    mn = a[0];
+    mx = a[0];
+    i = 1;
+    while (i < length(a)) {
+        if (a[i] < mn) { mn = a[i]; }
+        if (a[i] > mx) { mx = a[i]; }
+        i = i + 1;
+    }
+}
+
+normalize(a:int[]) returns b:int[] uses lo:int, hi:int {
+    b = a;
+    lo, hi = minmax(b);
+    b[0] = lo;
+    b[1] = hi;
+}
+
+copycheck(a:int[]) returns original:int, changed:int uses b:int[], c:int[] {
+    b = a;
+    c = b;
+    b[0] = 77;
+    original = c[0] + a[0];
+    changed = b[0];
+}
+
+mixed(a:int[]) returns n:int, b:int[] {
+    n = length(a);
+    b = a;
+}
+
+relay(a:int[]) returns b:int[], n:int {
+    n, b = mixed(a);
+}
+
+fact(n:int) returns r:int {
+    if (n <= 1) { r = 1; }
+    else { r = n * fact(n - 1); }
+}
+
+logic(n:int) returns r:int {
+    if ((n == 0 or 10 / n > 1) and not (n < 0)) { r = 1; }
+    else { r = 0; }
+}
+
+class(x:int) returns r:int { r = x + 1; }
+main() returns r:int { r = class(40) + 1; }
+
+trap() returns r:int { r = 1 / 0; r = 1; }
+quot(a:int, b:int) returns r:int { r = a / b; }
+read(a:int[], i:int) returns r:int { r = a[i]; }
+update(a:int[], i:int, v:int) returns b:int[] { b = a; b[i] = v; }
+pair() returns a:int, b:int, c:int { a = 2; b = 3; c = 5; }
+overlap() returns r:int uses spare:int { r, r, spare = pair(); }
