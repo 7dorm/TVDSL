@@ -1,5 +1,4 @@
-head(a:int[]) returns h:int {
-    // параметры неизменяемы; присваивание копирует массив
+head(a:int[]) returns h:int uses b:int[] {
     b = a;
     h = b[0];
 }

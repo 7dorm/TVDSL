@@ -1,4 +1,4 @@
-sum(n:int) returns r:int {
+sum(n:int) returns r:int uses i:int {
     i = 0;
     r = 0;
     while (i < n) {

@@ -1,3 +1,0 @@
-getlast(a:int[]) requires length(a) > 0 returns r:int {
-    r = a[length(a) - 1];
-}

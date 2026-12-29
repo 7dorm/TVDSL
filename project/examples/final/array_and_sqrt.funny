@@ -1,0 +1,19 @@
+reverse(a:int[]) returns b:int[] uses i:int, j:int, t:int {
+    b = a;
+    i = 0;
+    j = length(b) - 1;
+    while (i < j) {
+        t = b[i];
+        b[i] = b[j];
+        b[j] = t;
+        i = i + 1;
+        j = j - 1;
+    }
+}
+
+sqrtint(n:int) requires n >= 0 returns r:int {
+    r = 0;
+    while (r + 1 <= n / (r + 1)) {
+        r = r + 1;
+    }
+}

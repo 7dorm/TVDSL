@@ -1,0 +1,1 @@
+python3 -B -m project.test_steps --both 

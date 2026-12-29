@@ -1,8 +1,7 @@
-// Формула: отсортирован на отрезке [l, r]
 is_sorted(a:int[], l:int, r:int) =>
-    forall (k:int | (l <= k and k + 1 <= r) → a[k] <= a[k + 1]);
+    forall (k:int | (l <= k and k + 1 <= r) -> a[k] <= a[k + 1]);
 
-check_sorted(a:int[]) requires length(a) > 1 returns ok:int {
+check_sorted(a:int[]) requires length(a) > 1 returns ok:int uses i:int {
     ok = 1;
     i = 1;
     while (i < length(a)) {

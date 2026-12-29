@@ -3,7 +3,7 @@ swap(a:int, b:int) returns x:int, y:int {
     y = a;
 }
 
-main() returns r:int {
+main() returns r:int uses x:int, y:int {
     x, y = swap(1, 2);
     r = x - y;
 }
